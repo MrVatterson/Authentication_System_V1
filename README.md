@@ -50,4 +50,4 @@ This project is intended for educational and portfolio purposes, not production 
 
 ## Author
 
-Richard Shima Setlale
+Richard Shima Makhubedu
